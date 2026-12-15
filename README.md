@@ -12,7 +12,7 @@ The supplementary tables are available in [Faltings_types.pdf](Faltings_types.pd
 
 An interactive web version of the supplementary tables is also available, together with a calculator that determines the Faltings elliptic curve in the Q-isogeny class of a given elliptic curve defined over Q.
 
-Access the interactive tables and calculator [here](web/index.html).
+Access the interactive tables and calculator [here](https://matematicas.uam.es/~enrique.gonzalez.jimenez/research/tables/web_Faltings/)).
 
 ## Repository Structure
 
