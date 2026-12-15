@@ -1,6 +1,18 @@
 # Supplementary Material for Faltings Elliptic Curves in Twisted Q-Isogeny Classes
 
-The document `Faltings_types.pdf` contains the tables providing supplementary material for the manuscript [*Faltings elliptic curves in twisted Q-isogeny classes*] Res. Number Theory (2027) 13:4, by Enrique González-Jiménez and Joan-C. Lario.
+This repository contains the supplementary tables for the paper:
+
+Enrique González-Jiménez and Joan-C. Lario,  
+[*Faltings elliptic curves in twisted Q-isogeny classes*](https://link.springer.com/article/10.1007/s40993-026-00781-8),  
+*Research in Number Theory* **13**, Article 4 (2027).
+
+The supplementary tables are available in [Faltings_types.pdf](Faltings_types.pdf).
+
+## Interactive Tables and Faltings Elliptic Curve Calculator
+
+An interactive web version of the supplementary tables is also available, together with a calculator that determines the Faltings elliptic curve in the Q-isogeny class of a given elliptic curve defined over Q.
+
+Access the interactive tables and calculator [here](web/index.html).
 
 ## Repository Structure
 
